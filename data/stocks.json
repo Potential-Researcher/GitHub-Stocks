@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:38:12.470976Z",
+  "lastUpdated": "2026-12-28T23:34:49.288979Z",
   "symbols": [
     "AAPL"
   ],
@@ -7,15 +7,15 @@
     "AAPL": {
       "quote": {
         "symbol": "AAPL",
-        "price": 345.67,
-        "change": 0.0,
-        "changePercent": 0.0,
-        "open": 345.67,
-        "high": 345.67,
-        "low": 345.67,
-        "volume": 0,
+        "price": 343.76,
+        "change": -1.91,
+        "changePercent": -0.5526,
+        "open": 346.92,
+        "high": 347.99,
+        "low": 342.7,
+        "volume": 22137557,
         "prevClose": 345.67,
-        "latestTradingDay": "2026-12-25"
+        "latestTradingDay": "2026-12-28"
       },
       "history": []
     }
